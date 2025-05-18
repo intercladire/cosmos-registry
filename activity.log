@@ -697,3 +697,4 @@
 2025-08-05 00:11:26 improve logging format
 2025-01-31 04:17:19 improve caching
 2025-07-06 06:23:22 cleanup dependencies
+2025-05-18 16:52:12 better error handling
